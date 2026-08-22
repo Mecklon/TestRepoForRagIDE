@@ -15,8 +15,18 @@ int search(int num,int array[],int size)
 }
 int main()
 {
-    int array[]={1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20};
-    int size=sizeof(array)/sizeof(int);
-    for(int i=1;i<=size;i++)
-    cout<<search(i,array,size)<<" ";
+    int size;
+    cout<<"Enter size of array :";
+    cin>>size;
+    int array[size];
+    cout<<"Enter sorted elements of array :\n";
+    for(int i=0;i<size;i++)
+    {
+        cin>>array[i];
+    }
+    int target;
+    cout<<"Enter number to search :";
+    cin>>target;
+    cout<<search(target,array,size);
+    return 0;
 }

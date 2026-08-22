@@ -28,7 +28,8 @@ void permutation(string s,int i)
 int main()
 {
     string s;
-    cout<<"Enter the string :";cin>>s;
+    cout<<"Enter the string :";
+    getline(cin, s);
     permutation(s,0);
 
 }

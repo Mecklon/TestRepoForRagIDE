@@ -16,6 +16,15 @@ int sum(int nums[],int size)
 }
 int main()
 {
-    int nums[]={1,2,2},size=sizeof(nums)/sizeof(int);
+    int size;
+    cout<<"Enter size of array :";
+    cin>>size;
+    int nums[size];
+    cout<<"Enter elements of array :\n";
+    for(int i=0;i<size;i++)
+    {
+        cin>>nums[i];
+    }
     cout<<sum(nums,size);
+    return 0;
 }
